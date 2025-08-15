@@ -1,0 +1,6 @@
+[
+  {"date": "2025-01-01", "region": "EMEA", "product": "Widget A", "quantity": 10, "price": 12.5},
+  {"date": "2025-01-02", "region": "EMEA", "product": "Widget B", "quantity": 5, "price": 20},
+  {"date": "2025-01-03", "region": "APAC", "product": "Widget A", "quantity": 7, "price": 12.5},
+  {"date": "2025-01-05", "region": "AMER", "product": "Widget C", "quantity": 3, "price": 50}
+]

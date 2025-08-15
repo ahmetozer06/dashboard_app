@@ -1,0 +1,5 @@
+date,region,product,quantity,price
+2025-01-01,EMEA,Widget A,10,12.5
+2025-01-02,EMEA,Widget B,5,20
+2025-01-03,APAC,Widget A,7,12.5
+2025-01-05,AMER,Widget C,3,50
